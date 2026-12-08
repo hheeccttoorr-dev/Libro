@@ -4,7 +4,7 @@ public class TestLibro {
 
         // Dos objetos distintos con los mismos datos
         Libro libro1 = new Libro("El Quijote", "Cervantes", 1605);
-        Libro libro2 = new Libro("El Quijote", "Cervantes", 1605);
+        Libro libro2 = new Libro("El Quijote", "Cervantes", 1650);
         System.out.println(libro1);
 
         // == compara si las dos variables apuntan al MISMO objeto (da false)
