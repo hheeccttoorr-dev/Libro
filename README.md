@@ -11,7 +11,7 @@ Crea la clase Libro con los atributos titulo, autor y anio.
 -	Sobrescribe el método toString() para mostrar la información del libro.
   
 -	Sobrescribe los métodos equals() y hashCode()
--	
+  
 Clase de prueba: TestLibro.
 En la clase TestLibro, realiza las siguientes operaciones:
 •	Crea dos objetos Libro con los mismos datos.
